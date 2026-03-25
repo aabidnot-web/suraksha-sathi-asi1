@@ -1,0 +1,166 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Suraksha Sathi | ASI-1 Scam Analyzer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">API Innovate 2026 - Cybersecurity - Web</p>
+          <h1>Suraksha Sathi</h1>
+          <p class="lede">
+            Paste a suspicious message, email, offer, OTP request, or payment link. The app
+            uses ASI-1 twice: first to extract a structured threat report, then to turn that
+            report into plain-language next steps.
+          </p>
+          <div class="hero-badges">
+            <span>Structured ASI-1 Analysis</span>
+            <span>India-Focused Scam Signals</span>
+            <span>Action Plan In Seconds</span>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <p class="card-label">Built for real scam patterns</p>
+          <ul>
+            <li>UPI collect requests</li>
+            <li>Fake KYC and bank alerts</li>
+            <li>Parcel and job fraud</li>
+            <li>OTP harvesting attempts</li>
+            <li>Urgent impersonation scams</li>
+          </ul>
+        </aside>
+      </header>
+
+      <main class="main-grid">
+        <section class="panel input-panel">
+          <div class="panel-head">
+            <h2>Analyze Content</h2>
+            <button id="exampleBtn" class="ghost-button" type="button">Load Example</button>
+          </div>
+          <label class="input-label" for="content">
+            Suspicious text, URL, email, or message
+          </label>
+          <textarea
+            id="content"
+            rows="12"
+            placeholder="Example: Dear customer, your bank KYC has expired. Update immediately at https://secure-verify-pay.in or your account will be blocked today..."
+          ></textarea>
+          <div class="controls">
+            <button id="analyzeBtn" class="primary-button" type="button">Run ASI-1 Analysis</button>
+            <p id="status" class="status">Waiting for input.</p>
+          </div>
+          <div id="apiNote" class="api-note">Checking server configuration...</div>
+        </section>
+
+        <section class="panel results-panel">
+          <div class="panel-head">
+            <h2>Risk Report</h2>
+            <span id="verdictChip" class="verdict-chip neutral">No analysis yet</span>
+          </div>
+
+          <div class="metric-row">
+            <div class="metric-card">
+              <span>Risk Score</span>
+              <strong id="riskScore">--</strong>
+            </div>
+            <div class="metric-card">
+              <span>Attack Type</span>
+              <strong id="attackType">--</strong>
+            </div>
+            <div class="metric-card">
+              <span>Confidence</span>
+              <strong id="confidence">--</strong>
+            </div>
+          </div>
+
+          <div class="result-block">
+            <h3>Summary</h3>
+            <p id="summary">Run an analysis to see the verdict and supporting evidence.</p>
+          </div>
+
+          <div class="result-columns">
+            <div class="result-block">
+              <h3>Evidence</h3>
+              <ul id="evidenceList" class="bullet-list">
+                <li>Signals will appear here.</li>
+              </ul>
+            </div>
+            <div class="result-block">
+              <h3>Immediate Actions</h3>
+              <ul id="actionsList" class="bullet-list">
+                <li>Recommended actions will appear here.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="result-columns">
+            <div class="result-block">
+              <h3>Possible Data Exposure</h3>
+              <ul id="exposureList" class="bullet-list">
+                <li>Exposure risks will appear here.</li>
+              </ul>
+            </div>
+            <div class="result-block">
+              <h3>Language Signals</h3>
+              <ul id="languageList" class="bullet-list">
+                <li>Language indicators will appear here.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel guidance-panel">
+          <div class="panel-head">
+            <h2>ASI-1 Guidance</h2>
+            <span class="subtle-pill">Second pass reasoning</span>
+          </div>
+          <article id="guidance" class="guidance-output">
+            The response will convert the structured report into a shareable action plan.
+          </article>
+        </section>
+
+        <section class="panel explain-panel">
+          <div class="panel-head">
+            <h2>Why This Fits The Hackathon</h2>
+          </div>
+          <div class="explain-grid">
+            <div>
+              <h3>Meaningful ASI-1 Usage</h3>
+              <p>
+                The app does more than generic chat. It uses schema-constrained extraction for a
+                machine-readable scam report and then uses that report as context for a second
+                ASI-1 reasoning pass.
+              </p>
+            </div>
+            <div>
+              <h3>Built For Bharat</h3>
+              <p>
+                The prompts are tuned for UPI fraud, KYC scams, parcel scams, fake job messages,
+                and impersonation patterns that affect Indian users every day.
+              </p>
+            </div>
+            <div>
+              <h3>Submission Ready</h3>
+              <p>
+                Single-command run, no external frontend framework, clear README, and an obvious
+                ASI-1 integration path for judges to inspect in the source.
+              </p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
